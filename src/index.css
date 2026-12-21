@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", Arial, Helvetica, sans-serif;
+  --color-dbs-red: #f44336;
+  --color-dbs-red-dark: #d32f2f;
+  --color-dbs-accent: #ff0000;
+  --color-dbs-footer: #f1f1f1;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    color: #222222;
+    background-color: #ffffff;
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+}
+
+.auth-backdrop {
+  background-color: #141214;
+  background-image: url("/assets/auth-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.classic-excel-btn {
+  background-color: #efefef;
+  border: 1px solid #767676;
+  color: #111111;
+}
+
+.classic-excel-btn:hover {
+  background-color: #e5e5e5;
+}
+
+.classic-excel-btn:active {
+  background-color: #d8d8d8;
+}
+
+.overview-table {
+  border-collapse: collapse;
+}
+
+.overview-table th,
+.overview-table td {
+  border: 1px solid #1f1f1f;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "DBS Samarinda - Report Canvasing Sales Agent",
+  "description": "Sistem pelaporan aktivitas Canvasing Sales Agent DBS Telkom STO Dahlia Samarinda dengan autentikasi, input data laporan, upload dokumen gambar, tabel overview, dan ekspor Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
